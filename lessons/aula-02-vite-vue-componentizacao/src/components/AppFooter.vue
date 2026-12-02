@@ -1,6 +1,6 @@
 <template>
   <footer class="app-footer">
-    <small>Desenvolvimento de Sistemas Web · IFMA · 2026</small>
+    <small>Universo IF Avalia · Projeto Integrador · IFMA · Protótipo acadêmico 2026</small>
   </footer>
 </template>
 
@@ -12,4 +12,3 @@
   border-top: 1px solid #d9e2dc;
 }
 </style>
-
