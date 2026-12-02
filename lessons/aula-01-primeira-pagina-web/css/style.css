@@ -8,61 +8,92 @@ body {
   display: grid;
   place-items: center;
   padding: 24px;
-  color: #1f2933;
-  font-family: Arial, sans-serif;
-  background: #f4f7f5;
+  color: #172b3a;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(135deg, #edf5ff, #f4f7f5);
 }
 
 .card {
-  width: min(100%, 560px);
-  padding: 32px;
+  width: min(100%, 680px);
+  padding: clamp(24px, 5vw, 40px);
   background: #ffffff;
-  border-left: 8px solid #1f8f3a;
-  box-shadow: 0 18px 45px rgba(0, 48, 24, 0.12);
+  border: 1px solid #d7e4f1;
+  border-top: 7px solid #145da0;
+  border-radius: 16px;
+  box-shadow: 0 18px 45px rgba(18, 55, 91, 0.12);
 }
 
 .eyebrow {
-  margin: 0 0 8px;
-  color: #1f8f3a;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  margin: 0 0 10px;
+  color: #145da0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 h1 {
   margin: 0;
-  color: #123d27;
+  color: #123d63;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
 }
 
 .descricao {
-  margin: 12px 0 24px;
-  line-height: 1.6;
+  margin: 16px 0 24px;
+  color: #40566b;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.proposta {
+  padding: 18px 20px;
+  background: #f2f7fc;
+  border-radius: 10px;
+}
+
+.proposta h2 {
+  margin: 0 0 12px;
+  color: #174b78;
+  font-size: 1.1rem;
+}
+
+.proposta ul {
+  margin: 0;
+  padding-left: 22px;
+  line-height: 1.8;
 }
 
 .status {
   min-height: 24px;
-  margin: 0 0 16px;
+  margin: 22px 0 14px;
+  color: #174b78;
   font-weight: 700;
 }
 
 button {
-  padding: 12px 18px;
+  padding: 13px 20px;
   color: #ffffff;
   font: inherit;
   font-weight: 700;
-  background: #005c2e;
+  background: #145da0;
   border: 0;
-  border-radius: 4px;
+  border-radius: 8px;
   cursor: pointer;
 }
 
 button:hover {
-  background: #004522;
+  background: #0e477b;
 }
 
 button:focus-visible {
-  outline: 3px solid #f3c623;
+  outline: 3px solid #f0b429;
   outline-offset: 3px;
 }
 
+.nota {
+  margin: 18px 0 0;
+  color: #65788a;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
