@@ -1,8 +1,8 @@
 <template>
   <header class="app-header">
     <p class="eyebrow">IFMA · Projeto Integrador</p>
-    <h1>Projeto Integrador Web</h1>
-    <p>Primeiro protótipo organizado com Vue 3.</p>
+    <h1>Universo IF Avalia</h1>
+    <p>Protótipo para organizar avaliações, apresentar critérios e acompanhar devolutivas de aprendizagem.</p>
   </header>
 </template>
 
@@ -31,4 +31,3 @@
   text-transform: uppercase;
 }
 </style>
-
