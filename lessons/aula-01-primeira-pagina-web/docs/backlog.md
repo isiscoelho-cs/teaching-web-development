@@ -1,6 +1,8 @@
-# Backlog inicial — Universo IF Avalia
+# Backlog priorizado — Universo IF Avalia
 
 **Visão:** criar uma plataforma acadêmica que ajude a organizar avaliações, explicitar critérios e acompanhar devolutivas de aprendizagem. Este backlog descreve o escopo inicial do projeto; não implica integração com sistemas institucionais.
+
+As três histórias abaixo são as prioridades do primeiro incremento, conforme a atividade da Aula 01.
 
 ## P1 — Consultar a proposta
 
@@ -8,29 +10,23 @@
 
 **Critério observável:** a página inicial apresenta nome, propósito e público de forma compreensível.
 
-## P2 — Consultar avaliações
+## P2 — Consultar avaliações e critérios
 
-**Como** estudante, **quero** visualizar as avaliações e suas orientações **para** saber o que preciso realizar.
+**Como** estudante, **quero** visualizar avaliações, orientações e critérios **para** compreender o que preciso realizar e como meu trabalho será analisado.
 
-**Critério observável:** cada avaliação apresenta título, descrição, prazo quando definido e instruções.
+**Critério observável:** cada avaliação apresenta título, descrição, instruções e critérios em linguagem clara.
 
-## P3 — Entender os critérios
-
-**Como** estudante, **quero** consultar os critérios de avaliação **para** compreender como meu trabalho será analisado.
-
-**Critério observável:** os critérios são exibidos em linguagem clara e associados à atividade correspondente.
-
-## P4 — Acompanhar devolutivas
+## P3 — Acompanhar devolutivas
 
 **Como** estudante, **quero** visualizar feedback e resultado **para** identificar avanços e pontos que posso melhorar.
 
-**Critério observável:** a tela distingue resultado, comentário e situação da avaliação.
+**Critério observável:** a interface distingue resultado, comentário e situação da avaliação.
 
-## P5 — Organizar avaliações
+## Ideias para incrementos futuros (não priorizadas neste primeiro incremento)
 
-**Como** professor, **quero** cadastrar e organizar avaliações **para** manter atividades e critérios estruturados.
-
-**Critério observável:** o fluxo de cadastro exige título e descrição e permite revisar as informações antes de publicar.
+- **Organização docente:** permitir que professores organizem avaliações e critérios.
+- **Papéis e permissões:** definir os acessos de estudante e professor.
+- **Rubricas:** desenhar o fluxo de criação e consulta de rubricas.
 
 ## Fora do escopo deste protótipo
 
@@ -38,9 +34,3 @@
 - gravação de notas oficiais ou integração com SUAP;
 - armazenamento de dados pessoais;
 - publicação de avaliações para turmas reais.
-
-## Próximas ideias
-
-- [ ] Definir os papéis e permissões de estudante e professor.
-- [ ] Desenhar o fluxo de criação de avaliação e rubrica.
-- [ ] Definir como feedback e resultados serão apresentados.
