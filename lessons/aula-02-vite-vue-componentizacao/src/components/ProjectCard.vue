@@ -1,27 +1,43 @@
+<script setup>
+import { ref } from 'vue'
+
+const props = defineProps({
+  titulo: { type: String, required: true },
+  descricao: { type: String, required: true },
+})
+
+const emit = defineEmits(['interesse'])
+const interessado = ref(false)
+
+function marcarInteresse() {
+  if (interessado.value) return
+  interessado.value = true
+  emit('interesse', props.titulo)
+}
+</script>
+
 <template>
   <article class="project-card">
-    <p class="label">Proposta do projeto</p>
-    <h2>Avaliações com critérios claros</h2>
-    <p>
-      O Universo IF Avalia pretende reunir atividades, critérios e devolutivas
-      em um só ambiente, ajudando estudantes a entender o que será avaliado
-      e professores a organizar o acompanhamento.
-    </p>
-    <ul>
-      <li>Atividades e orientações organizadas;</li>
-      <li>Critérios de avaliação visíveis;</li>
-      <li>Feedback para apoiar a aprendizagem.</li>
-    </ul>
-    <p class="disclaimer">
-      Protótipo acadêmico: esta tela ainda não autentica usuários nem salva notas.
-    </p>
+    <p class="label">Frente do projeto</p>
+    <h2>{{ titulo }}</h2>
+    <p>{{ descricao }}</p>
+    <button
+      type="button"
+      :aria-pressed="interessado"
+      :disabled="interessado"
+      @click="marcarInteresse"
+    >
+      {{ interessado ? 'Interesse registrado' : 'Marcar interesse' }}
+    </button>
   </article>
 </template>
 
 <style scoped>
 .project-card {
+  height: 100%;
   padding: 24px;
   background: #f2f7fc;
+  border: 1px solid #d7e4f1;
   border-left: 8px solid #145da0;
   border-radius: 8px;
 }
@@ -32,13 +48,9 @@
 }
 
 .project-card > p:not(.label) {
-  margin: 12px 0 16px;
+  margin: 12px 0 20px;
+  color: #40566b;
   line-height: 1.6;
-}
-
-.project-card ul {
-  padding-left: 22px;
-  line-height: 1.8;
 }
 
 .label {
@@ -50,10 +62,27 @@
   text-transform: uppercase;
 }
 
-.disclaimer {
-  padding-top: 12px;
-  color: #5f6b65;
-  font-size: 0.85rem;
-  border-top: 1px solid #d9e2dc;
+button {
+  min-height: 44px;
+  padding: 12px 18px;
+  color: #ffffff;
+  font-weight: 700;
+  background: #145da0;
+  border: 0;
+  border-radius: 6px;
+}
+
+button:hover:not(:disabled) {
+  background: #0e477b;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.72;
+}
+
+button:focus-visible {
+  outline: 3px solid #f0b429;
+  outline-offset: 3px;
 }
 </style>
