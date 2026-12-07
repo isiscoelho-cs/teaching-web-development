@@ -1,0 +1,29 @@
+name: Web course validation
+
+on:
+  push:
+    branches: [feat/universo-if-avalia-aulas-01-02]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  aula-02-build:
+    name: Aula 02–04 Vue build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.16.0
+          cache: npm
+          cache-dependency-path: lessons/aula-02-vite-vue-componentizacao/package-lock.json
+      - name: Install dependencies
+        working-directory: lessons/aula-02-vite-vue-componentizacao
+        run: npm ci
+      - name: Build Vue application
+        working-directory: lessons/aula-02-vite-vue-componentizacao
+        run: npm run build
