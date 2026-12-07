@@ -1,8 +1,8 @@
 <template>
   <header class="app-header">
     <p class="eyebrow">IFMA · Projeto Integrador</p>
-    <h1>Universo IF Avalia</h1>
-    <p>Organização de avaliações, critérios transparentes e acompanhamento da aprendizagem.</p>
+    <h1>Meu Projeto Integrador Web</h1>
+    <p>Primeiro protótipo organizado com Vue 3.</p>
   </header>
 </template>
 
@@ -14,21 +14,21 @@
 
 .app-header h1 {
   margin: 0;
-  color: #123d63;
+  color: #123d27;
 }
 
 .app-header > p:last-child {
-  max-width: 62ch;
   margin: 12px 0 0;
   line-height: 1.6;
 }
 
 .eyebrow {
   margin: 0 0 8px;
-  color: #145da0;
+  color: #1f8f3a;
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 </style>
+
